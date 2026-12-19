@@ -1,34 +1,47 @@
-# GitHub Profile README — RohitGautam11
+# RohitGautam11 — GitHub Profile README (v2)
 
-## Files included
+## What changed in this version
 
-- `README.md` — your profile page.
-- `.github/workflows/snake.yml` — automatically generates and publishes the contribution snake animation.
+- Updated the project showcase to use the live AI Centralized System repository URL verified on GitHub.
+- Improved the layout with a two-column project showcase.
+- Added a corrected snake workflow using `Platane/snk/svg-only@v3`.
+- Added both light and dark snake SVG outputs.
+- Added a GitHub `blob/...?...raw=true` image fallback in the README.
+- Kept stats cards, technology icons, animated typing, and profile-view counter.
 
-## Install
+## Install / update
 
-1. Create a **public** GitHub repository named exactly `RohitGautam11`.
-2. Make sure the repository owner is `RohitGautam11`.
-3. Upload `README.md` to the repository root.
-4. Upload `.github/workflows/snake.yml` while preserving the folder structure.
-5. Open the repository's **Settings → Actions → General** and make sure Actions are enabled. The workflow has `contents: write` permission declared in the YAML.
-6. Open the **Actions** tab, select **Generate contribution snake**, and click **Run workflow**.
-7. When it succeeds, an `output` branch will be created. The snake animation will then appear in your profile README.
+1. Download and extract this ZIP.
+2. Open `https://github.com/RohitGautam11/RohitGautam11`.
+3. Replace the repository's root `README.md` with this package's `README.md`.
+4. Upload `.github/workflows/snake.yml` and preserve the exact folder path.
+5. Commit both files to the repository's default branch (`main`).
+6. Open **Settings → Actions → General**.
+7. Under **Workflow permissions**, choose **Read and write permissions**, then save.
+8. Open **Actions → Generate contribution snake → Run workflow**.
+9. Wait for the run to complete successfully. It should create/update the `output` branch.
+10. Refresh your profile. The snake image should then load.
 
-You can also push the files with Git:
+## Git commands
+
+From a local clone of your profile repository, copy the package files into it, then run:
 
 ```bash
-git clone https://github.com/RohitGautam11/RohitGautam11.git
-cd RohitGautam11
-# Copy README.md and the .github folder into this repository
 git add README.md .github/workflows/snake.yml
-git commit -m "Add modern GitHub profile README"
+git commit -m "Improve GitHub profile and add contribution snake workflow"
 git push origin main
 ```
 
-## Before publishing
+## Snake troubleshooting
 
-- Check that the featured project links are correct and that those repositories/projects are public or otherwise accessible.
-- Replace or remove any project you do not want to feature.
-- The profile stats, typing animation, visitor counter, and contribution snake use third-party services. They may occasionally be rate-limited or unavailable; your README and repositories will still work.
-- The GitHub stats cards are community-hosted services, not official GitHub statistics. They may not display private-repository activity unless configured by their service.
+- The SVG URL cannot work until the workflow has completed successfully and published the `output` branch.
+- If the workflow fails with a permission error, check **Settings → Actions → General → Workflow permissions** and enable read/write access.
+- Open the failed Actions run and inspect its logs. Do not create the `output` branch manually with an empty file.
+- After a successful run, verify these files exist in the `output` branch:
+  - `github-contribution-grid-snake.svg`
+  - `github-contribution-grid-snake-dark.svg`
+
+## Notes
+
+- External image services (typing SVG, skill icons, stats cards, visitor counter, banner) can have outages or rate limits. They are decorative and do not affect your GitHub repository.
+- Review the project descriptions and remove anything you do not want to showcase.
